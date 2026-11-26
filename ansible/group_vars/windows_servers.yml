@@ -6,7 +6,7 @@ ansible_winrm_kerberos_delegation: true
 ansible_winrm_server_cert_validation: ignore # Required for self-signed certs
 
 ad_domain: CAVE.TANGLEDWIRES.XYZ
-ad_dns: 10.2.1.103 # The DNS server that Windows Server hosts other than ad_initial_dc should use
+ad_dns: 10.2.1.146 # The DNS server that Windows Server hosts other than ad_initial_dc should use
 
 # Where to get Exchange Server from
 exchange_url: "https://download.microsoft.com/download/ad9b1e53-f28e-4a82-987d-6c88803795b2/ExchangeServerSE-x64.iso"

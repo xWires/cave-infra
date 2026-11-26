@@ -1,9 +1,8 @@
 ---
-- name: Configure all Windows servers
+- name: Enable RDP on all Windows servers
   hosts: windows_servers
   roles:
     - windows_server_rdp
-    - windows_server_backup
 
 - name: Configure domain controller(s)
   hosts: ad_dcs
@@ -13,6 +12,7 @@
       private: true
   roles:
     - ad_dc
+    - windows_server_backup
 
 - name: Configure Exchange server(s)
   hosts: exchange_servers
